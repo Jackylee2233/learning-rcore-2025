@@ -1,0 +1,5 @@
+[book]
+authors = ["Jackylee2233"]
+language = "en"
+src = "src"
+title = "learning-rcore-notes"
